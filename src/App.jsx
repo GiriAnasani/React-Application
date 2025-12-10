@@ -191,7 +191,7 @@ Next Steps - `;
     <div className="ppe-page">
       <div className="ppe-left">
         <div className="ppe-card">
-          <h2 className="ppe-header">PPE Raise Form</h2>
+          <h2 className="ppe-header">PPE Form Submit</h2>
 
           <form onSubmit={handleSubmit} className="ppe-form-vertical">
             <div className="form-field">
